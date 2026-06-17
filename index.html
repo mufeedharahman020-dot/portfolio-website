@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Mufeetha Rahman M T — Portfolio</title>
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=Inter:wght@300;400;500&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+<nav>
+  <a class="nav-logo" href="#hero">MR.</a>
+  <ul class="nav-links">
+    <li><a href="#about">About</a></li>
+    <li><a href="#skills">Skills</a></li>
+    <li><a href="#projects">Projects</a></li>
+    <li><a href="#education">Education</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+  <button class="hamburger" onclick="toggleMenu()" aria-label="Menu">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<div class="mobile-menu" id="mobileMenu">
+  <a href="#about" onclick="closeMenu()">About</a>
+  <a href="#skills" onclick="closeMenu()">Skills</a>
+  <a href="#projects" onclick="closeMenu()">Projects</a>
+  <a href="#education" onclick="closeMenu()">Education</a>
+  <a href="#contact" onclick="closeMenu()">Contact</a>
+</div>
+
+<!-- HERO -->
+<section id="hero">
+  <div class="hero-inner">
+    <div class="hero-eyebrow">AI &amp; Data Science Student</div>
+    <h1>Hi, I'm <span class="grad">Mufeetha Rahman M T</span></h1>
+    <p class="hero-sub">B.Tech student in Artificial Intelligence and Data Science, passionate about problem-solving, technology, and building meaningful solutions through innovation.</p>
+    <div class="btn-group">
+      <a href="#projects" class="btn btn-primary">View My Work</a>
+      <a href="#contact" class="btn btn-outline">Get in Touch</a>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+  <p class="section-label">About Me</p>
+  <div class="about-grid">
+    <div class="about-img-wrap">🤖</div>
+    <div class="about-text">
+      <h2>Curious. Driven.<br>Always learning.</h2>
+      <p>I am a B.Tech student in Artificial Intelligence and Data Science with a growing interest in technology, problem-solving, and continuous learning.</p>
+      <p>I am passionate about building my skills, exploring new technologies, and creating meaningful solutions through innovation and dedication.</p>
+      <p>Currently in my <strong>2nd year</strong> at APJ Abdul Kalam Technological University (KTU), I am also participating in the <strong>Deephub AI Student Internship Program (DSIP)</strong> to gain hands-on experience in full stack development and real-world project deployment.</p>
+    </div>
+  </div>
+</section>
+
+<!-- SKILLS -->
+<section id="skills">
+  <p class="section-label">Skills</p>
+  <h2>What I bring to the table</h2>
+  <div class="skills-section-grid">
+    <div class="skills-group">
+      <h3>💡 Soft Skills</h3>
+      <div class="skills-tags">
+        <span class="skill-tag">Problem Solving</span>
+        <span class="skill-tag">Teamwork</span>
+        <span class="skill-tag">Communication</span>
+        <span class="skill-tag">Time Management</span>
+        <span class="skill-tag">Adaptability</span>
+        <span class="skill-tag">Critical Thinking</span>
+        <span class="skill-tag">Leadership</span>
+      </div>
+    </div>
+    <div class="skills-group">
+      <h3>💻 Technical Skills</h3>
+      <div class="skills-tags">
+        <span class="skill-tag tech">HTML</span>
+        <span class="skill-tag tech">CSS</span>
+        <span class="skill-tag tech">JavaScript</span>
+        <span class="skill-tag tech">Python</span>
+        <span class="skill-tag tech">Git &amp; GitHub</span>
+        <span class="skill-tag tech">AI Basics</span>
+        <span class="skill-tag tech">Data Analysis</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects">
+  <p class="section-label">Projects</p>
+  <h2>Things I've built</h2>
+  <div class="projects-grid">
+    <div class="project-card">
+      <div class="project-thumb">🌐</div>
+      <div class="project-body">
+        <span class="project-tag">HTML · CSS · JavaScript</span>
+        <h3>Portfolio Website</h3>
+        <ul>
+          <li>Designed and developed a personal portfolio website to showcase skills, education, and achievements.</li>
+          <li>Built using HTML, CSS, and JavaScript with a responsive, user-friendly interface.</li>
+          <li>Demonstrates my learning journey, technical skills, and professional profile.</li>
+        </ul>
+        <div class="project-links">
+          <a href="https://github.com/mufeedharahman020-dot" target="_blank">GitHub →</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- EDUCATION -->
+<section id="education">
+  <p class="section-label">Education</p>
+  <h2>Academic background</h2>
+  <div class="timeline">
+
+    <div class="timeline-item">
+      <div class="timeline-dot"></div>
+      <div class="timeline-date">2025 — 2029</div>
+      <h3>B.Tech in Artificial Intelligence and Data Science</h3>
+      <p class="institution">APJ Abdul Kalam Technological University (KTU)</p>
+      <p>Currently in 2nd year. Focusing on AI fundamentals, data analysis, programming, and web development.</p>
+    </div>
+
+    <div class="timeline-item">
+      <div class="timeline-dot"></div>
+      <div class="timeline-date">2025 — Present</div>
+      <span class="timeline-badge">Internship</span>
+      <h3>Full Stack Development Intern</h3>
+      <p class="institution">Deephub AI Student Internship Program (DSIP)</p>
+      <p>Building real-world projects in HTML, CSS, JavaScript and deploying via GitHub and Vercel.</p>
+    </div>
+
+    <div class="timeline-item">
+      <div class="timeline-dot"></div>
+      <div class="timeline-date">2024</div>
+      <h3>Higher Secondary Education (Plus Two)</h3>
+      <p class="institution">Kerala Higher Secondary Education — DHSE Kerala &nbsp;|&nbsp; Stream: Computer Science</p>
+      <p>Completed higher secondary education with a focus on Computer Science, gaining foundational knowledge in programming, mathematics, and logical problem-solving skills.</p>
+    </div>
+
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+  <p class="section-label">Contact</p>
+  <div class="contact-layout">
+    <div class="contact-info">
+      <h2>Let's connect.</h2>
+      <p>I'm open to internships, collaborations, and learning opportunities. Feel free to reach out — I'd love to hear from you!</p>
+      <div class="contact-links">
+        <a class="contact-link" href="mailto:Mufeedharahman020@gmail.com">
+          <span class="contact-link-icon">✉️</span> Mufeedharahman020@gmail.com
+        </a>
+        <a class="contact-link" href="https://github.com/mufeedharahman020-dot" target="_blank">
+          <span class="contact-link-icon">🐙</span> github.com/mufeedharahman020-dot
+        </a>
+        <a class="contact-link" href="https://www.linkedin.com/in/mufeetha-rahman-ba11233b4" target="_blank">
+          <span class="contact-link-icon">💼</span> linkedin.com/in/mufeetha-rahman
+        </a>
+      </div>
+    </div>
+    <div class="contact-form">
+      <div class="form-group">
+        <label for="name">Name</label>
+        <input type="text" id="name" placeholder="Your name"/>
+      </div>
+      <div class="form-group">
+        <label for="email">Email</label>
+        <input type="email" id="email" placeholder="your@email.com"/>
+      </div>
+      <div class="form-group">
+        <label for="message">Message</label>
+        <textarea id="message" placeholder="Say hello or tell me about an opportunity..."></textarea>
+      </div>
+      <a href="mailto:Mufeedharahman020@gmail.com" class="btn btn-primary">Send Message</a>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <p>© 2026 <span>Mufeetha Rahman M T</span> · Built with HTML &amp; CSS · Deployed on Vercel</p>
+</footer>
+
+<script>
+  function toggleMenu() {
+    document.getElementById('mobileMenu').classList.toggle('open');
+  }
+  function closeMenu() {
+    document.getElementById('mobileMenu').classList.remove('open');
+  }
+  document.addEventListener('click', function(e) {
+    const menu = document.getElementById('mobileMenu');
+    const hamburger = document.querySelector('.hamburger');
+    if (!menu.contains(e.target) && !hamburger.contains(e.target)) {
+      menu.classList.remove('open');
+    }
+  });
+</script>
+
+</body>
+</html>
